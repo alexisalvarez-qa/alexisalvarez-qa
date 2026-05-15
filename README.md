@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Alexis Alvarez Ruiz 👋
 
-<!--
-**alexisalvarez-qa/alexisalvarez-qa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## QA Engineer Jr
 
-Here are some ideas to get you started:
+QA Engineer Jr en formación con experiencia práctica en:
+- Manual Testing
+- API Testing
+- Jira
+- Postman
+- Regression Testing
+- Smoke Testing
+- REST APIs
+- JSON Validation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Actualmente cursando el programa QA Engineer en TripleTen.
+
+## Tools & Technologies
+- Jira
+- Postman
+- Chrome DevTools
+- JSON
+- REST APIs
+- HTML/CSS
+- JavaScript
+- Python
+- MySQL
+- MongoDB
+
+## Currently Learning
+- Software Testing
+- QA Automation
+- Agile/Scrum
+- API Validation
+- Git & GitHub
+
+## Projects
+- QA Documentation
+- Bug Reports
+- Test Cases
+- API Testing Projects
+
+## Connect With Me
+LinkedIn:
+www.linkedin.com/in/alexis-alvarez-ruiz-14384a229/
